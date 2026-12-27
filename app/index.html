@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+<!-- LILAVADI CONSULT, версия 27.12.2026-2 -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -159,7 +160,12 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('ins
 $('ny').hidden=Date.now()>=Date.parse('2027-01-05T00:00:00+05:00');
 const nl=navigator.language||'';
 show(new URLSearchParams(location.search).get('l')||mem.get('lang')||(/^uz/i.test(nl)?'uz':/^en/i.test(nl)?'en':'ru'));
-if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker'in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('sw.js').catch(()=>{});
+// Автообновление: вернулись в приложение – сверяем страницу с сайтом, изменилась – перезагружаем
+const page=()=>fetch('./',{cache:'no-cache'}).then(r=>r.ok?r.text():null).catch(()=>null);
+let base=null,checked=Date.now();page().then(t=>base=t);
+document.addEventListener('visibilitychange',async()=>{if(document.hidden||Date.now()-checked<30000)return;checked=Date.now();
+const t=await page();if(t&&base&&t!==base)location.reload();else base=base||t});}
 }
 </script>
 </body>
