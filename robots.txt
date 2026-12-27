@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lilavadiconsult.github.io/sitemap.xml
+Sitemap: https://lilavadiconsult.uz/sitemap.xml

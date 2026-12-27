@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://lilavadiconsult.github.io/app/?l=ru</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.github.io/app/?l=ru"/>
-    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.github.io/app/?l=uz"/>
-    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.github.io/app/?l=uzc"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.github.io/app/?l=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.github.io/app/"/>
+    <loc>https://lilavadiconsult.uz/app/?l=ru</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.uz/app/?l=ru"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.uz/app/?l=uz"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.uz/app/?l=uzc"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.uz/app/?l=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.uz/app/"/>
   </url>
   <url>
-    <loc>https://lilavadiconsult.github.io/app/?l=uz</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.github.io/app/?l=ru"/>
-    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.github.io/app/?l=uz"/>
-    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.github.io/app/?l=uzc"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.github.io/app/?l=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.github.io/app/"/>
+    <loc>https://lilavadiconsult.uz/app/?l=uz</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.uz/app/?l=ru"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.uz/app/?l=uz"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.uz/app/?l=uzc"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.uz/app/?l=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.uz/app/"/>
   </url>
   <url>
-    <loc>https://lilavadiconsult.github.io/app/?l=uzc</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.github.io/app/?l=ru"/>
-    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.github.io/app/?l=uz"/>
-    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.github.io/app/?l=uzc"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.github.io/app/?l=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.github.io/app/"/>
+    <loc>https://lilavadiconsult.uz/app/?l=uzc</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.uz/app/?l=ru"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.uz/app/?l=uz"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.uz/app/?l=uzc"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.uz/app/?l=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.uz/app/"/>
   </url>
   <url>
-    <loc>https://lilavadiconsult.github.io/app/?l=en</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.github.io/app/?l=ru"/>
-    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.github.io/app/?l=uz"/>
-    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.github.io/app/?l=uzc"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.github.io/app/?l=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.github.io/app/"/>
+    <loc>https://lilavadiconsult.uz/app/?l=en</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lilavadiconsult.uz/app/?l=ru"/>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://lilavadiconsult.uz/app/?l=uz"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://lilavadiconsult.uz/app/?l=uzc"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lilavadiconsult.uz/app/?l=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lilavadiconsult.uz/app/"/>
   </url>
 </urlset>
