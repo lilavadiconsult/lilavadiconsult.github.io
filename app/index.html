@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
-<!-- LILAVADI CONSULT, версия 27.12.2026-2 -->
+<!-- LILAVADI CONSULT, версия 27.12.2026-3 -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -26,13 +26,13 @@ button,.btn{font:inherit;min-height:52px;cursor:pointer;border:0;border-radius:1
 header{background:var(--navy);color:#fff;padding-top:calc(16px + env(safe-area-inset-top,0px));position:relative;overflow:hidden}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative}
 .top img{width:124px;height:auto;display:block}
-select{font:inherit;font-size:16px;min-height:44px;padding:0 10px;color:#fff;background:var(--deep);border:1px solid #6a75ad;border-radius:12px}
+select{font:inherit;font-size:16px;min-height:44px;padding:0 38px 0 14px;color:#fff;-webkit-appearance:none;appearance:none;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;border:1px solid #6a75ad;border-radius:12px}
 .flower{display:block;width:min(68vw,38vh,330px);height:auto;margin:0 auto 4px}
 header p{font-size:18px;color:#dfe3f7;max-width:34em}
 .acts{display:grid;gap:12px;margin-top:20px;max-width:460px}
 .note{background:var(--gold);color:var(--deep);padding-top:18px;padding-bottom:18px;font-weight:600}
 .calc{background:var(--deep);color:#fff}
-.calc select{width:100%;min-height:54px;font-size:17px;background:var(--navy)}
+.calc select{width:100%;min-height:54px;font-size:17px;background-color:var(--navy)}select option{color:var(--ink);background:#fff}
 .calc label,.lb{display:block;margin:0 0 6px;color:#dfe3f7}
 .row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:18px 0}
 .step{display:flex;align-items:center;gap:14px;font-size:24px;font-weight:700}
@@ -60,7 +60,7 @@ footer{background:var(--navy);color:#fff}footer .sm{color:#c3c9e8;margin-top:24p
 .bar a{padding:8px 4px;font-size:16px;background:#e9ecf8;color:var(--navy)}.bar a:first-child{background:var(--navy);color:#fff}
 #how{background:#fff;color:var(--ink);border-radius:14px;padding:14px 16px;margin-top:12px;max-width:460px}
 [hidden]{display:none!important}
-@media(min-width:800px){.flower{position:absolute;right:max(18px,calc(50vw - 520px));top:70px;width:400px}header{min-height:520px}header>:not(.top,.flower){max-width:540px}h1{margin-top:60px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}}
+@media(min-width:800px){.flower{position:absolute;right:max(18px,calc(50vw - 520px));top:84px;width:min(400px,38vw);margin:0}header{min-height:520px}header>:not(.top,.flower){max-width:min(540px,calc(100% - 38vw - 28px))}h1{margin-top:60px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -155,7 +155,7 @@ $('dl').onchange=()=>{done=[...document.querySelectorAll('#dl input')].flatMap((
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});
 addEventListener('appinstalled',()=>{$('inst').hidden=true});
 $('inst').onclick=async()=>{if(ask){const a=ask;ask=null;a.prompt();return}
-$('how').textContent=/iPhone|iPad/.test(navigator.userAgent)?T[L].ios:T[L].how;$('how').hidden=false};
+$('how').textContent=/iPhone|iPad/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1)?T[L].ios:T[L].how;$('how').hidden=false};
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('inst').hidden=true;
 $('ny').hidden=Date.now()>=Date.parse('2027-01-05T00:00:00+05:00');
 const nl=navigator.language||'';
