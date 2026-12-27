@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="ru">
-<!-- LILAVADI CONSULT, версия 27.12.2026-4 -->
+<html lang="ru" translate="no">
+<!-- LILAVADI CONSULT, версия 27.12.2026-5 -->
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Виза в Таиланд – LILAVADI CONSULT</title>
 <meta name="description" content="Электронная виза в Таиланд для граждан Узбекистана: цены, документы, анкета-опросник, контакты.">
@@ -60,7 +60,7 @@ footer{background:var(--navy);color:#fff}footer .sm{color:#c3c9e8;margin-top:24p
 .bar a{padding:8px 4px;font-size:16px;background:#e9ecf8;color:var(--navy)}.bar a:first-child{background:var(--navy);color:#fff}
 #how{background:#fff;color:var(--ink);border-radius:14px;padding:14px 16px;margin-top:12px;max-width:460px}
 [hidden]{display:none!important}
-@media(min-width:800px){.flower{position:absolute;right:max(18px,calc(50vw - 520px));top:84px;width:min(400px,38vw);margin:0}header{min-height:520px}header>:not(.top,.flower){max-width:min(540px,calc(100% - 38vw - 28px))}h1{margin-top:60px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}}
+@media(min-width:800px){.flower{position:absolute;right:max(18px,calc(50vw - 520px));top:84px;width:min(400px,38vw);margin:0}header{min-height:520px}header>:not(.top,.flower){max-width:min(540px,calc(100% - min(400px,38vw) - 28px))}h1{margin-top:60px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -148,7 +148,7 @@ $('dl').innerHTML=t.d.map((x,i)=>`<li><input type="checkbox" id="d${i}"${done.in
 $('sl').innerHTML=t.s.map(x=>`<li><div><b>${x[0]}</b>${x[1]}</div></li>`).join('');
 $('ql').innerHTML=t.q.map(x=>`<details><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('');
 $('form1').href=$('form2').href='https://lilavadiconsult.github.io/?l='+L;sum()}
-$('lang').onchange=e=>{mem.set('lang',e.target.value);show(e.target.value)};
+$('lang').onchange=e=>{const l=e.target.value;mem.set('lang',l);history.replaceState(null,'','?l='+l);show(l)};
 $('visa').onchange=$('fill').onchange=sum;
 $('plus').onclick=()=>{if(n<50)n++;sum()};$('minus').onclick=()=>{if(n>1)n--;sum()};
 $('dl').onchange=()=>{done=[...document.querySelectorAll('#dl input')].flatMap((e,i)=>e.checked?[i]:[]);mem.set('docs',JSON.stringify(done))};
@@ -159,7 +159,8 @@ $('how').textContent=/iPhone|iPad/.test(navigator.userAgent)||(/Macintosh/.test(
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('inst').hidden=true;
 $('ny').hidden=Date.now()>=Date.parse('2027-01-05T00:00:00+05:00');
 const nl=navigator.language||'';
-show(new URLSearchParams(location.search).get('l')||mem.get('lang')||(/^uz/i.test(nl)?'uz':/^en/i.test(nl)?'en':'ru'));
+// Язык, который клиент выбрал сам, важнее языка в ссылке от бота
+show(mem.get('lang')||new URLSearchParams(location.search).get('l')||(/^uz/i.test(nl)?'uz':/^en/i.test(nl)?'en':'ru'));
 if('serviceWorker'in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('sw.js').catch(()=>{});
 // Автообновление: вернулись в приложение – сверяем страницу с сайтом, изменилась – перезагружаем
 const page=()=>fetch('./',{cache:'no-cache'}).then(r=>r.ok?r.text():null).catch(()=>null);
